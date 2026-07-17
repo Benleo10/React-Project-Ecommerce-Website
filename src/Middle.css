@@ -1,0 +1,12 @@
+.middle{
+    width: 100vw;
+    height: 90vh;
+    background: linear-gradient(to right, #3300fc, #95008a, #eb0000);
+    overflow-y:scroll;
+    scrollbar-width: none;
+}
+.product-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
