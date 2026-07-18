@@ -8,15 +8,14 @@ import File2 from './File2'
 import Top from './Top'
 import Middle from './Middle'
 import Bottom from './Bottom'
+import UseEffect from './UseEffect'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-     <Top></Top>
-     <Middle></Middle>
-     <Bottom></Bottom>
+      <UseEffect></UseEffect>
     </>
   )
 }
